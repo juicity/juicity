@@ -26,6 +26,10 @@ Juicity is implemented with the following goals:
 - [daeuniverse/dae](https://github.com/daeuniverse/dae) <img src="https://www.v2fly.org/tools/linux.svg" height=16/> (CLI)
 - [daeuniverse/daed](https://github.com/daeuniverse/daed) <img src="https://www.v2fly.org/tools/linux.svg" height=16/> (Web UI)
 - [v2rayA/v2rayA](https://github.com/v2rayA/v2rayA) <img src="https://www.v2fly.org/tools/win.svg" height=16/><img src="https://www.v2fly.org/tools/linux.svg" height=16/><img src="https://www.v2fly.org/tools/apple.svg" height=16/> (Web UI)
+- [dyhkwong/Exclave](https://github.com/dyhkwong/Exclave) (Android)
+- [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) (iOS)
+- [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) (iOS)
+- [2dust/v2rayN](https://github.com/2dust/v2rayN) (Windows / macOS)
 
 ## Link Format
 
