@@ -30,6 +30,7 @@ Juicity is implemented with the following goals:
 - [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) (iOS)
 - [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) (iOS)
 - [2dust/v2rayN](https://github.com/2dust/v2rayN) (Windows / macOS)
+- [Iman/caspian](https://github.com/Iman/caspian) <img src="https://www.v2fly.org/tools/win.svg" height=16/><img src="https://www.v2fly.org/tools/linux.svg" height=16/><img src="https://www.v2fly.org/tools/apple.svg" height=16/> (Web UI, Wi-Fi hotspot gateway)
 
 ## Link Format
 
